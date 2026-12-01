@@ -1,5 +1,5 @@
 {
-  "frissitve": "2026. november",
+  "frissitve": "2026. december",
   "filmek": [
     {
       "magyar_cim": "AVATAR - A VÍZ ÚTJA",
@@ -14,8 +14,8 @@
       "eredeti_cim": "HOGYAN TUDNÉK ÉLNI NÉLKÜLED?",
       "forgalmazo": "INTERCOM",
       "bemutato": "2024-12-12",
-      "bevetel": 2343714461,
-      "nezoszam": 1086856
+      "bevetel": 2344474961,
+      "nezoszam": 1087248
     },
     {
       "magyar_cim": "ZOOTROPOLIS 2",
@@ -54,8 +54,8 @@
       "eredeti_cim": "SPIDER-MAN: BRAND NEW DAY",
       "forgalmazo": "INTERCOM",
       "bemutato": "2026-07-30",
-      "bevetel": 1801641101,
-      "nezoszam": 644149
+      "bevetel": 1809998851,
+      "nezoszam": 647276
     },
     {
       "magyar_cim": "AVATAR: TŰZ ÉS HAMU",
@@ -78,6 +78,14 @@
       "eredeti_cim": "THE ODYSSEY",
       "forgalmazo": "UIP",
       "bemutato": "2026-07-16",
+      "bevetel": 1510837330,
+      "nezoszam": 534605
+    },
+    {
+      "magyar_cim": "ODÜSSZEIA",
+      "eredeti_cim": "THE ODYSSEY",
+      "forgalmazo": "UIP",
+      "bemutato": "2026-07-16",
       "bevetel": 1493540105,
       "nezoszam": 527954
     },
@@ -86,16 +94,8 @@
       "eredeti_cim": "AVENGERS: ENDGAME ENCORE",
       "forgalmazo": "FORUM",
       "bemutato": "2026-09-24",
-      "bevetel": 1467550847,
-      "nezoszam": 889728
-    },
-    {
-      "magyar_cim": "ODÜSSZEIA",
-      "eredeti_cim": "THE ODYSSEY",
-      "forgalmazo": "UIP",
-      "bemutato": "2026-07-16",
-      "bevetel": 1447445950,
-      "nezoszam": 509224
+      "bevetel": 1473265412,
+      "nezoszam": 891385
     },
     {
       "magyar_cim": "AGYMANÓK 2.",
@@ -194,6 +194,14 @@
       "nezoszam": 700417
     },
     {
+      "magyar_cim": "HOGYAN TUDNÉK ÉLNI NÉLKÜLED? 2.",
+      "eredeti_cim": "HOGYAN TUDNÉK ÉLNI NÉLKÜLED? 2.",
+      "forgalmazo": "INTERCOM",
+      "bemutato": "2026-11-12",
+      "bevetel": 982192524,
+      "nezoszam": 380289
+    },
+    {
       "magyar_cim": "TOP GUN: MAVERICK",
       "eredeti_cim": "TOP GUN MAVERICK",
       "forgalmazo": "UIP",
@@ -222,8 +230,8 @@
       "eredeti_cim": "THE DEVIL WEARS PRADA 2",
       "forgalmazo": "FORUM",
       "bemutato": "2026-04-30",
-      "bevetel": 949970372,
-      "nezoszam": 360458
+      "bevetel": 950057632,
+      "nezoszam": 360630
     },
     {
       "magyar_cim": "BOHÉM RAPSZÓDIA",
@@ -398,8 +406,8 @@
       "eredeti_cim": "MINIONS & MONSTERS",
       "forgalmazo": "UIP",
       "bemutato": "2026-06-25",
-      "bevetel": 693401604,
-      "nezoszam": 277087
+      "bevetel": 699351614,
+      "nezoszam": 279482
     },
     {
       "magyar_cim": "STAR WARS III. RÉSZ: A SITH-EK BOSSZÚJA / 20. ÉVFORDULÓ",
@@ -754,20 +762,20 @@
       "nezoszam": 354652
     },
     {
+      "magyar_cim": "A MANDALÓRI ÉS GROGU",
+      "eredeti_cim": "THE MANDALORIAN AND GROGU",
+      "forgalmazo": "FORUM",
+      "bemutato": "2026-05-21",
+      "bevetel": 540311495,
+      "nezoszam": 192635
+    },
+    {
       "magyar_cim": "VENOM",
       "eredeti_cim": "VENOM",
       "forgalmazo": "INTERCOM",
       "bemutato": "2018-10-04",
       "bevetel": 540252395,
       "nezoszam": 356648
-    },
-    {
-      "magyar_cim": "A MANDALÓRI ÉS GROGU",
-      "eredeti_cim": "THE MANDALORIAN AND GROGU",
-      "forgalmazo": "FORUM",
-      "bemutato": "2026-05-21",
-      "bevetel": 540220495,
-      "nezoszam": 192435
     },
     {
       "magyar_cim": "VALAMI AMERIKA 3",
@@ -830,8 +838,8 @@
       "eredeti_cim": "TOY STORY 5",
       "forgalmazo": "FORUM",
       "bemutato": "2026-06-18",
-      "bevetel": 526092359,
-      "nezoszam": 210849
+      "bevetel": 526124109,
+      "nezoszam": 210899
     },
     {
       "magyar_cim": "A KARIB-TENGER KALÓZAI: ISMERETLEN VIZEKEN",
@@ -1006,8 +1014,8 @@
       "eredeti_cim": "MAGYAR MENYEGZŐ",
       "forgalmazo": "FORUM",
       "bemutato": "2026-01-22",
-      "bevetel": 479852429,
-      "nezoszam": 220798
+      "bevetel": 480241179,
+      "nezoszam": 220995
     },
     {
       "magyar_cim": "AQUAMAN ÉS AZ ELVESZETT KIRÁLYSÁG",
@@ -1216,6 +1224,14 @@
       "bemutato": "2008-11-06",
       "bevetel": 434301412,
       "nezoszam": 442828
+    },
+    {
+      "magyar_cim": "VERITY",
+      "eredeti_cim": "VERITY",
+      "forgalmazo": "INTERCOM",
+      "bemutato": "2026-10-01",
+      "bevetel": 434274361,
+      "nezoszam": 169663
     },
     {
       "magyar_cim": "HARRY POTTER ÉS AZ AZKABANI FOGOLY",
@@ -1514,20 +1530,20 @@
       "nezoszam": 276604
     },
     {
+      "magyar_cim": "BACKROOMS - HÁTSÓ SZOBÁK",
+      "eredeti_cim": "BACKROOMS",
+      "forgalmazo": "FORUM",
+      "bemutato": "2026-05-28",
+      "bevetel": 385530788,
+      "nezoszam": 144525
+    },
+    {
       "magyar_cim": "BAYWATCH",
       "eredeti_cim": "BAYWATCH",
       "forgalmazo": "UIP DUNA FILM",
       "bemutato": "2017-07-13",
       "bevetel": 385000499,
       "nezoszam": 286822
-    },
-    {
-      "magyar_cim": "BACKROOMS - HÁTSÓ SZOBÁK",
-      "eredeti_cim": "BACKROOMS",
-      "forgalmazo": "FORUM",
-      "bemutato": "2026-05-28",
-      "bevetel": 384459268,
-      "nezoszam": 143722
     },
     {
       "magyar_cim": "SOLO: EGY STAR WARS-TÖRTÉNET",
@@ -1594,6 +1610,14 @@
       "nezoszam": 469265
     },
     {
+      "magyar_cim": "MANCS ŐRJÁRAT: A DÍNÓFILM",
+      "eredeti_cim": "PAW PATROL: THE DINO MOVIE",
+      "forgalmazo": "UIP",
+      "bemutato": "2026-08-06",
+      "bevetel": 370678342,
+      "nezoszam": 152913
+    },
+    {
       "magyar_cim": "MÚMIA VISSZATÉR",
       "eredeti_cim": "",
       "forgalmazo": "UIP DUNA FILM",
@@ -1634,6 +1658,14 @@
       "nezoszam": 171615
     },
     {
+      "magyar_cim": "A VADON SZÍVE",
+      "eredeti_cim": "HEART OF THE BEAST",
+      "forgalmazo": "UIP",
+      "bemutato": "2026-09-24",
+      "bevetel": 358235674,
+      "nezoszam": 140021
+    },
+    {
       "magyar_cim": "A SÖTÉT ÖTVEN ÁRNYALATA",
       "eredeti_cim": "FIFTY SHADES DARKER",
       "forgalmazo": "UIP DUNA FILM",
@@ -1650,14 +1682,6 @@
       "nezoszam": 285399
     },
     {
-      "magyar_cim": "MANCS ŐRJÁRAT: A DÍNÓFILM",
-      "eredeti_cim": "PAW PATROL: THE DINO MOVIE",
-      "forgalmazo": "UIP",
-      "bemutato": "2026-08-06",
-      "bevetel": 356852812,
-      "nezoszam": 147714
-    },
-    {
       "magyar_cim": "KACSALÁBON",
       "eredeti_cim": "MIGRATION",
       "forgalmazo": "UIP",
@@ -1672,14 +1696,6 @@
       "bemutato": "2004-02-05",
       "bevetel": 355594382,
       "nezoszam": 456709
-    },
-    {
-      "magyar_cim": "VERITY",
-      "eredeti_cim": "VERITY",
-      "forgalmazo": "INTERCOM",
-      "bemutato": "2026-10-01",
-      "bevetel": 355564296,
-      "nezoszam": 141679
     },
     {
       "magyar_cim": "DOCTOR STRANGE",
@@ -1798,8 +1814,8 @@
       "eredeti_cim": "MOST VAGY SOHA!",
       "forgalmazo": "FORUM",
       "bemutato": "2024-03-14",
-      "bevetel": 343371562,
-      "nezoszam": 172745
+      "bevetel": 343450302,
+      "nezoszam": 172844
     },
     {
       "magyar_cim": "DZSUNGELTÚRA",
@@ -1822,6 +1838,14 @@
       "eredeti_cim": "VAIANA",
       "forgalmazo": "FORUM",
       "bemutato": "2026-07-09",
+      "bevetel": 337099482,
+      "nezoszam": 133317
+    },
+    {
+      "magyar_cim": "VAIANA",
+      "eredeti_cim": "VAIANA",
+      "forgalmazo": "FORUM",
+      "bemutato": "2026-07-09",
       "bevetel": 336866182,
       "nezoszam": 133172
     },
@@ -1832,14 +1856,6 @@
       "bemutato": "2011-07-28",
       "bevetel": 336643444,
       "nezoszam": 273087
-    },
-    {
-      "magyar_cim": "VAIANA",
-      "eredeti_cim": "VAIANA",
-      "forgalmazo": "FORUM",
-      "bemutato": "2026-07-09",
-      "bevetel": 335997862,
-      "nezoszam": 132696
     },
     {
       "magyar_cim": "MÁSNAPOSOK 3",
@@ -2170,12 +2186,20 @@
       "nezoszam": 229333
     },
     {
+      "magyar_cim": "A KAPTÁR",
+      "eredeti_cim": "RESIDENT EVIL",
+      "forgalmazo": "INTERCOM",
+      "bemutato": "2026-09-17",
+      "bevetel": 302356210,
+      "nezoszam": 111736
+    },
+    {
       "magyar_cim": "PADDINGTON PERUBAN",
       "eredeti_cim": "PADDINGTON IN PERU",
       "forgalmazo": "INTERCOM",
       "bemutato": "2025-01-23",
-      "bevetel": 302095563,
-      "nezoszam": 137446
+      "bevetel": 302133363,
+      "nezoszam": 137464
     },
     {
       "magyar_cim": "BAZI NAGY GÖRÖG LAGZI",
@@ -2288,14 +2312,6 @@
       "bemutato": "2017-03-02",
       "bevetel": 296308913,
       "nezoszam": 205049
-    },
-    {
-      "magyar_cim": "A VADON SZÍVE",
-      "eredeti_cim": "HEART OF THE BEAST",
-      "forgalmazo": "UIP",
-      "bemutato": "2026-09-24",
-      "bevetel": 295965674,
-      "nezoszam": 118262
     },
     {
       "magyar_cim": "UTAZÓK",
@@ -2754,14 +2770,6 @@
       "nezoszam": 290088
     },
     {
-      "magyar_cim": "A KAPTÁR",
-      "eredeti_cim": "RESIDENT EVIL",
-      "forgalmazo": "INTERCOM",
-      "bemutato": "2026-09-17",
-      "bevetel": 264698626,
-      "nezoszam": 99525
-    },
-    {
       "magyar_cim": "ÖRÖKKÉVALÓK",
       "eredeti_cim": "ETERNALS",
       "forgalmazo": "FORUM",
@@ -2994,6 +3002,14 @@
       "nezoszam": 143551
     },
     {
+      "magyar_cim": "VERDÁK: 20. ÉVFORDULÓ",
+      "eredeti_cim": "CARS: 20TH ANNIVERSARY",
+      "forgalmazo": "FORUM",
+      "bemutato": "2026-09-17",
+      "bevetel": 242969901,
+      "nezoszam": 281006
+    },
+    {
       "magyar_cim": "KUNG FU PANDA 2.",
       "eredeti_cim": "KUNG FU PANDA 2.",
       "forgalmazo": "UIP DUNA FILM",
@@ -3024,14 +3040,6 @@
       "bemutato": "2012-08-23",
       "bevetel": 242228323,
       "nezoszam": 203008
-    },
-    {
-      "magyar_cim": "VERDÁK: 20. ÉVFORDULÓ",
-      "eredeti_cim": "CARS: 20TH ANNIVERSARY",
-      "forgalmazo": "FORUM",
-      "bemutato": "2026-09-17",
-      "bevetel": 241873376,
-      "nezoszam": 280581
     },
     {
       "magyar_cim": "AMERIKA KAPITÁNY: A TÉL KATONÁJA",
@@ -3168,6 +3176,14 @@
       "bemutato": "2026-07-09",
       "bevetel": 235484545,
       "nezoszam": 92093
+    },
+    {
+      "magyar_cim": "AZ ÖRÖKSÉG",
+      "eredeti_cim": "AZ ÖRÖKSÉG",
+      "forgalmazo": "VERTIGO",
+      "bemutato": "2026-10-22",
+      "bevetel": 234992717,
+      "nezoszam": 89472
     },
     {
       "magyar_cim": "AZ ELVESZETT VILÁG",
@@ -3320,6 +3336,14 @@
       "bemutato": "2023-03-02",
       "bevetel": 229002658,
       "nezoszam": 110247
+    },
+    {
+      "magyar_cim": "AZ ÉHEZŐK VIADALA: AZ ARATÁS HAJNALA",
+      "eredeti_cim": "THE HUNGER GAMES: SUNRISE ON THE REAPING",
+      "forgalmazo": "FORUM",
+      "bemutato": "2026-11-19",
+      "bevetel": 228880624,
+      "nezoszam": 78780
     },
     {
       "magyar_cim": "A SÖTÉT LOVAG",
@@ -4178,6 +4202,14 @@
       "nezoszam": 177457
     },
     {
+      "magyar_cim": "CSAJOS HÉTVÉGE",
+      "eredeti_cim": "SPA WEEKEND",
+      "forgalmazo": "PROROM",
+      "bemutato": "2026-09-17",
+      "bevetel": 188302762,
+      "nezoszam": 72902
+    },
+    {
       "magyar_cim": "KONTORLL",
       "eredeti_cim": "",
       "forgalmazo": "BUDAPEST FILM",
@@ -4618,6 +4650,14 @@
       "nezoszam": 63115
     },
     {
+      "magyar_cim": "A NEMZET ARANYAI",
+      "eredeti_cim": "A NEMZET ARANYAI",
+      "forgalmazo": "FORUM",
+      "bemutato": "2023-04-20",
+      "bevetel": 175027774,
+      "nezoszam": 100661
+    },
+    {
       "magyar_cim": "JOHN WICK: 2. FELVONÁS",
       "eredeti_cim": "JOHN WICK: CHAPTER 2",
       "forgalmazo": "FREEMAN",
@@ -4634,20 +4674,20 @@
       "nezoszam": 115421
     },
     {
-      "magyar_cim": "A NEMZET ARANYAI",
-      "eredeti_cim": "A NEMZET ARANYAI",
-      "forgalmazo": "FORUM",
-      "bemutato": "2023-04-20",
-      "bevetel": 174898234,
-      "nezoszam": 100493
-    },
-    {
       "magyar_cim": "TROLLOK",
       "eredeti_cim": "TROLLS",
       "forgalmazo": "INTERCOM",
       "bemutato": "2016-10-27",
       "bevetel": 174273710,
       "nezoszam": 134893
+    },
+    {
+      "magyar_cim": "A MÁSIK MAMI",
+      "eredeti_cim": "OTHER MOMMY",
+      "forgalmazo": "UIP",
+      "bemutato": "2026-10-08",
+      "bevetel": 174171047,
+      "nezoszam": 73311
     },
     {
       "magyar_cim": "TESTRŐL ÉS LÉLEKRŐL",
@@ -4728,6 +4768,14 @@
       "bemutato": "2012-08-30",
       "bevetel": 172939887,
       "nezoszam": 140145
+    },
+    {
+      "magyar_cim": "INSIDIOUS – KÖZTÜNK JÁRNAK",
+      "eredeti_cim": "INSIDIOUS: OUT OF THE FURTHER",
+      "forgalmazo": "INTERCOM",
+      "bemutato": "2026-08-20",
+      "bevetel": 172856370,
+      "nezoszam": 62456
     },
     {
       "magyar_cim": "A KAPTÁR - A TÚLVILÁG 3D",
@@ -4906,14 +4954,6 @@
       "nezoszam": 119903
     },
     {
-      "magyar_cim": "CSAJOS HÉTVÉGE",
-      "eredeti_cim": "SPA WEEKEND",
-      "forgalmazo": "PROROM",
-      "bemutato": "2026-09-17",
-      "bevetel": 168077282,
-      "nezoszam": 65695
-    },
-    {
       "magyar_cim": "A CSODÁLATOS PÓKEMEBER",
       "eredeti_cim": "THE AMAZING SPIDER - MAN",
       "forgalmazo": "INTERCOM",
@@ -4952,14 +4992,6 @@
       "bemutato": "2015-02-05",
       "bevetel": 167790063,
       "nezoszam": 106585
-    },
-    {
-      "magyar_cim": "INSIDIOUS – KÖZTÜNK JÁRNAK",
-      "eredeti_cim": "INSIDIOUS: OUT OF THE FURTHER",
-      "forgalmazo": "INTERCOM",
-      "bemutato": "2026-08-20",
-      "bevetel": 167690726,
-      "nezoszam": 60445
     },
     {
       "magyar_cim": "KERESD A NŐT",
@@ -5062,8 +5094,8 @@
       "eredeti_cim": "LEE CRONIN'S THE MUMMY",
       "forgalmazo": "INTERCOM",
       "bemutato": "2026-04-16",
-      "bevetel": 164471083,
-      "nezoszam": 57654
+      "bevetel": 164658423,
+      "nezoszam": 57736
     },
     {
       "magyar_cim": "AZ EMOJI-FILM",
@@ -5298,6 +5330,14 @@
       "nezoszam": 172790
     },
     {
+      "magyar_cim": "SIKOLY 7.",
+      "eredeti_cim": "SCREAM 7",
+      "forgalmazo": "FORUM",
+      "bemutato": "2026-02-26",
+      "bevetel": 157540049,
+      "nezoszam": 58215
+    },
+    {
       "magyar_cim": "ANYÁM NYAKÁN",
       "eredeti_cim": "FAILURE TO LAUNCH",
       "forgalmazo": "UIP DUNA FILM",
@@ -5336,14 +5376,6 @@
       "bemutato": "2013-10-24",
       "bevetel": 156217655,
       "nezoszam": 118120
-    },
-    {
-      "magyar_cim": "SIKOLY 7.",
-      "eredeti_cim": "SCREAM 7",
-      "forgalmazo": "FORUM",
-      "bemutato": "2026-02-26",
-      "bevetel": 156206949,
-      "nezoszam": 58083
     },
     {
       "magyar_cim": "A LÁTHATATLAN EMBER",
@@ -5424,6 +5456,14 @@
       "bemutato": "2012-11-22",
       "bevetel": 154966841,
       "nezoszam": 118834
+    },
+    {
+      "magyar_cim": "MORTAL KOMBAT 2",
+      "eredeti_cim": "MORTAL KOMBAT 2",
+      "forgalmazo": "INTERCOM",
+      "bemutato": "2026-05-07",
+      "bevetel": 154466015,
+      "nezoszam": 54709
     },
     {
       "magyar_cim": "A DIKTÁTOR",
@@ -5970,20 +6010,20 @@
       "nezoszam": 52084
     },
     {
+      "magyar_cim": "AZ OAK STREET VÉGE",
+      "eredeti_cim": "THE END OF OAK STREET",
+      "forgalmazo": "INTERCOM",
+      "bemutato": "2026-08-13",
+      "bevetel": 141529895,
+      "nezoszam": 52664
+    },
+    {
       "magyar_cim": "NOSFERATU",
       "eredeti_cim": "NOSFERATU",
       "forgalmazo": "UIP",
       "bemutato": "2025-01-02",
       "bevetel": 141463529,
       "nezoszam": 53391
-    },
-    {
-      "magyar_cim": "AZ OAK STREET VÉGE",
-      "eredeti_cim": "THE END OF OAK STREET",
-      "forgalmazo": "INTERCOM",
-      "bemutato": "2026-08-13",
-      "bevetel": 141438895,
-      "nezoszam": 52464
     },
     {
       "magyar_cim": "PÓKEMBER 3",
@@ -6114,14 +6154,6 @@
       "nezoszam": 95919
     },
     {
-      "magyar_cim": "A MÁSIK MAMI",
-      "eredeti_cim": "OTHER MOMMY",
-      "forgalmazo": "UIP",
-      "bemutato": "2026-10-08",
-      "bevetel": 138592597,
-      "nezoszam": 60331
-    },
-    {
       "magyar_cim": "EVOLÚCIÓ",
       "eredeti_cim": "",
       "forgalmazo": "INTERCOM",
@@ -6190,8 +6222,8 @@
       "eredeti_cim": "NYUGATI NYARALÁS",
       "forgalmazo": "FORUM",
       "bemutato": "2022-09-15",
-      "bevetel": 137171772,
-      "nezoszam": 89261
+      "bevetel": 137199712,
+      "nezoszam": 89291
     },
     {
       "magyar_cim": "GABI BABAHÁZA: A FILM",
@@ -6264,6 +6296,14 @@
       "bemutato": "2018-06-21",
       "bevetel": 135795483,
       "nezoszam": 97852
+    },
+    {
+      "magyar_cim": "MEGHÍVÁS",
+      "eredeti_cim": "THE INVITE",
+      "forgalmazo": "FORUM",
+      "bemutato": "2026-07-02",
+      "bevetel": 135589278,
+      "nezoszam": 50885
     },
     {
       "magyar_cim": "BLÖFF",
@@ -6360,14 +6400,6 @@
       "bemutato": "1995-05-08",
       "bevetel": 134032444,
       "nezoszam": 467645
-    },
-    {
-      "magyar_cim": "MEGHÍVÁS",
-      "eredeti_cim": "THE INVITE",
-      "forgalmazo": "FORUM",
-      "bemutato": "2026-07-02",
-      "bevetel": 133818332,
-      "nezoszam": 50211
     },
     {
       "magyar_cim": "NEM KELLESZ ELÉGGÉ",
@@ -6530,6 +6562,14 @@
       "nezoszam": 89039
     },
     {
+      "magyar_cim": "ÁTKOZOTT BOSZORKÁK 2.",
+      "eredeti_cim": "PRACTICAL MAGIC 2",
+      "forgalmazo": "INTERCOM",
+      "bemutato": "2026-09-10",
+      "bevetel": 130019504,
+      "nezoszam": 50045
+    },
+    {
       "magyar_cim": "A SZÁLLITÓ",
       "eredeti_cim": "TRANSPORTER",
       "forgalmazo": "INTERCOM",
@@ -6608,14 +6648,6 @@
       "bemutato": "2011-11-24",
       "bevetel": 128748631,
       "nezoszam": 109963
-    },
-    {
-      "magyar_cim": "ÁTKOZOTT BOSZORKÁK 2.",
-      "eredeti_cim": "PRACTICAL MAGIC 2",
-      "forgalmazo": "INTERCOM",
-      "bemutato": "2026-09-10",
-      "bevetel": 128488354,
-      "nezoszam": 49433
     },
     {
       "magyar_cim": "MÁR MEGINT NEM FÉREK A BŐRÖDBE",
@@ -7370,6 +7402,14 @@
       "nezoszam": 105039
     },
     {
+      "magyar_cim": "TORRENTE 6. - AZ ELNÖKI ÜGY",
+      "eredeti_cim": "TORRENTE PRESIDENTE",
+      "forgalmazo": "CINETEL MEDIA DISTRIBUTION",
+      "bemutato": "2026-09-03",
+      "bevetel": 114582180,
+      "nezoszam": 41901
+    },
+    {
       "magyar_cim": "HORTON",
       "eredeti_cim": "HORTON HEARS A WHO",
       "forgalmazo": "INTERCOM",
@@ -7608,14 +7648,6 @@
       "bemutato": "2019-06-06",
       "bevetel": 111821054,
       "nezoszam": 71829
-    },
-    {
-      "magyar_cim": "TORRENTE 6. - AZ ELNÖKI ÜGY",
-      "eredeti_cim": "TORRENTE PRESIDENTE",
-      "forgalmazo": "CINETEL MEDIA DISTRIBUTION",
-      "bemutato": "2026-09-03",
-      "bevetel": 111721110,
-      "nezoszam": 41105
     },
     {
       "magyar_cim": "KUTYÁK ÉS MACSKÁK-A RUSNYA MACSKA BOSSZÚJA(2)",
@@ -7970,12 +8002,28 @@
       "nezoszam": 51455
     },
     {
+      "magyar_cim": "BOGYÓ ÉS BABÓCA 7. - MESÉK A PÖTTYÖS HÁZBÓL",
+      "eredeti_cim": "BOGYÓ ÉS BABÓCA 7. - MESÉK A PÖTTYÖS HÁZBÓL",
+      "forgalmazo": "KEDD KFT.",
+      "bemutato": "2025-08-14",
+      "bevetel": 108207856,
+      "nezoszam": 45742
+    },
+    {
       "magyar_cim": "TRON: ARES",
       "eredeti_cim": "TRON: ARES",
       "forgalmazo": "FORUM",
       "bemutato": "2025-10-09",
       "bevetel": 108119799,
       "nezoszam": 39125
+    },
+    {
+      "magyar_cim": "MÉG EGY KÍVÁNSÁG",
+      "eredeti_cim": "MÉG EGY KÍVÁNSÁG",
+      "forgalmazo": "MEGAFILM",
+      "bemutato": "2026-10-15",
+      "bevetel": 108052856,
+      "nezoszam": 49946
     },
     {
       "magyar_cim": "BLOKÁD",
@@ -7994,14 +8042,6 @@
       "nezoszam": 101736
     },
     {
-      "magyar_cim": "BOGYÓ ÉS BABÓCA 7. - MESÉK A PÖTTYÖS HÁZBÓL",
-      "eredeti_cim": "BOGYÓ ÉS BABÓCA 7. - MESÉK A PÖTTYÖS HÁZBÓL",
-      "forgalmazo": "KEDD KFT.",
-      "bemutato": "2025-08-14",
-      "bevetel": 107848171,
-      "nezoszam": 45594
-    },
-    {
       "magyar_cim": "CSATAHAJÓ",
       "eredeti_cim": "BATTLESHIP",
       "forgalmazo": "UIP DUNA FILM",
@@ -8016,6 +8056,14 @@
       "bemutato": "2000-11-30",
       "bevetel": 107623816,
       "nezoszam": 214367
+    },
+    {
+      "magyar_cim": "ELFELEJTETT SZIGET",
+      "eredeti_cim": "FORGOTTEN ISLAND",
+      "forgalmazo": "UIP",
+      "bemutato": "2026-10-15",
+      "bevetel": 107540370,
+      "nezoszam": 41760
     },
     {
       "magyar_cim": "G.I.JOE - MEGTORLÁS",
@@ -8214,8 +8262,8 @@
       "eredeti_cim": "READY OR NOT 2: HERE I COME",
       "forgalmazo": "FORUM",
       "bemutato": "2026-03-26",
-      "bevetel": 104323677,
-      "nezoszam": 38896
+      "bevetel": 104449823,
+      "nezoszam": 38973
     },
     {
       "magyar_cim": "ÉDES KIS SEMMISÉG",
@@ -9042,6 +9090,14 @@
       "nezoszam": 111964
     },
     {
+      "magyar_cim": "GONOSZ HALOTT: ÉGJ!",
+      "eredeti_cim": "EVIL DEAD BURN",
+      "forgalmazo": "INTERCOM",
+      "bemutato": "2026-07-09",
+      "bevetel": 93647014,
+      "nezoszam": 33003
+    },
+    {
       "magyar_cim": "VILLÁMTOLVAJ-PERCY JACKSON ÉS AZ OLIMPOSZIAK",
       "eredeti_cim": "THE LIGHTNING THIEF - PERCY  JACKSON AND THE OLYMPIANS",
       "forgalmazo": "INTERCOM",
@@ -9208,14 +9264,6 @@
       "bemutato": "2007-02-01",
       "bevetel": 92080817,
       "nezoszam": 88083
-    },
-    {
-      "magyar_cim": "GONOSZ HALOTT: ÉGJ!",
-      "eredeti_cim": "EVIL DEAD BURN",
-      "forgalmazo": "INTERCOM",
-      "bemutato": "2026-07-09",
-      "bevetel": 91514678,
-      "nezoszam": 31947
     },
     {
       "magyar_cim": "MISSION: IMPOSSIBLE",
@@ -9794,6 +9842,14 @@
       "nezoszam": 172632
     },
     {
+      "magyar_cim": "AGYAGPOFA",
+      "eredeti_cim": "CLAYFACE",
+      "forgalmazo": "INTERCOM",
+      "bemutato": "2026-10-22",
+      "bevetel": 84324630,
+      "nezoszam": 30621
+    },
+    {
       "magyar_cim": "HERKULES",
       "eredeti_cim": "",
       "forgalmazo": "INTERCOM",
@@ -9952,6 +10008,14 @@
       "bemutato": "2025-12-25",
       "bevetel": 82710926,
       "nezoszam": 33010
+    },
+    {
+      "magyar_cim": "KALAPOS MACSKA",
+      "eredeti_cim": "THE CAT IN THE HAT",
+      "forgalmazo": "INTERCOM",
+      "bemutato": "2026-11-05",
+      "bevetel": 82680425,
+      "nezoszam": 31070
     },
     {
       "magyar_cim": "FÉKTELEN HARAG",
@@ -10378,14 +10442,6 @@
       "nezoszam": 289613
     },
     {
-      "magyar_cim": "MÉG EGY KÍVÁNSÁG",
-      "eredeti_cim": "MÉG EGY KÍVÁNSÁG",
-      "forgalmazo": "MEGAFILM",
-      "bemutato": "2026-10-15",
-      "bevetel": 78325614,
-      "nezoszam": 38379
-    },
-    {
       "magyar_cim": "VIRSLIPARTI",
       "eredeti_cim": "SAUSAGE PARTY",
       "forgalmazo": "INTERCOM",
@@ -10706,6 +10762,14 @@
       "nezoszam": 52558
     },
     {
+      "magyar_cim": "PRÉRIFARKAS VISSZAVÁG",
+      "eredeti_cim": "COYOTE VS. ACME",
+      "forgalmazo": "PROROM",
+      "bemutato": "2026-09-24",
+      "bevetel": 75466054,
+      "nezoszam": 31518
+    },
+    {
       "magyar_cim": "MINT A HURRIKÁN",
       "eredeti_cim": "",
       "forgalmazo": "UIP DUNA FILM",
@@ -10736,6 +10800,14 @@
       "bemutato": "1998-07-17",
       "bevetel": 75021732,
       "nezoszam": 255013
+    },
+    {
+      "magyar_cim": "CSONGOR ÉS TÜNDE",
+      "eredeti_cim": "CSONGOR ÉS TÜNDE",
+      "forgalmazo": "FORUM",
+      "bemutato": "2025-04-17",
+      "bevetel": 74963003,
+      "nezoszam": 43716
     },
     {
       "magyar_cim": "STAR TREK",
@@ -10792,14 +10864,6 @@
       "bemutato": "1998-01-23",
       "bevetel": 74439475,
       "nezoszam": 264237
-    },
-    {
-      "magyar_cim": "CSONGOR ÉS TÜNDE",
-      "eredeti_cim": "CSONGOR ÉS TÜNDE",
-      "forgalmazo": "FORUM",
-      "bemutato": "2025-04-17",
-      "bevetel": 74405223,
-      "nezoszam": 41693
     },
     {
       "magyar_cim": "RAYA ÉS AZ UTOLSÓ SÁRKÁNY",
@@ -11010,6 +11074,14 @@
       "nezoszam": 104288
     },
     {
+      "magyar_cim": "SILENT HILL - VISSZATÉRÉS",
+      "eredeti_cim": "RETURN TO SILENT HILL",
+      "forgalmazo": "PROROM",
+      "bemutato": "2026-02-05",
+      "bevetel": 73099455,
+      "nezoszam": 26649
+    },
+    {
       "magyar_cim": "TAD, AZ ELVESZETT FELFEDEZŐ ÉS A SMARAGDTÁBLA",
       "eredeti_cim": "TAD THE LOST EXPLORER AND THE EMERALD TABLET",
       "forgalmazo": "UIP",
@@ -11032,14 +11104,6 @@
       "bemutato": "1998-01-02",
       "bevetel": 72965752,
       "nezoszam": 282361
-    },
-    {
-      "magyar_cim": "SILENT HILL - VISSZATÉRÉS",
-      "eredeti_cim": "RETURN TO SILENT HILL",
-      "forgalmazo": "PROROM",
-      "bemutato": "2026-02-05",
-      "bevetel": 72940359,
-      "nezoszam": 26565
     },
     {
       "magyar_cim": "STREETDANCE - STEP UP 2.",
@@ -11194,6 +11258,14 @@
       "nezoszam": 51534
     },
     {
+      "magyar_cim": "DIGGER",
+      "eredeti_cim": "DIGGER",
+      "forgalmazo": "INTERCOM",
+      "bemutato": "2026-10-01",
+      "bevetel": 71775295,
+      "nezoszam": 28575
+    },
+    {
       "magyar_cim": "BOLONDOK ARANYA",
       "eredeti_cim": "FOOLS GOLD",
       "forgalmazo": "INTERCOM",
@@ -11296,14 +11368,6 @@
       "bemutato": "2001-03-15",
       "bevetel": 70926217,
       "nezoszam": 105040
-    },
-    {
-      "magyar_cim": "ELFELEJTETT SZIGET",
-      "eredeti_cim": "FORGOTTEN ISLAND",
-      "forgalmazo": "UIP",
-      "bemutato": "2026-10-15",
-      "bevetel": 70885685,
-      "nezoszam": 28106
     },
     {
       "magyar_cim": "HOGYAN ROHANJ VESZTEDBE",
@@ -11530,6 +11594,14 @@
       "nezoszam": 51336
     },
     {
+      "magyar_cim": "FÉLRELÉPNI SZABAD",
+      "eredeti_cim": "FÉLRELÉPNI SZABAD",
+      "forgalmazo": "MEGAFILM",
+      "bemutato": "2026-09-24",
+      "bevetel": 69122413,
+      "nezoszam": 30028
+    },
+    {
       "magyar_cim": "HELLBOY : AZ ARANYHADSEREG",
       "eredeti_cim": "HELLBOY 2: THE GOLDEN ARMY",
       "forgalmazo": "UIP DUNA FILM",
@@ -11666,6 +11738,14 @@
       "nezoszam": 63020
     },
     {
+      "magyar_cim": "VADLÓ KILENC",
+      "eredeti_cim": "WILD HORSE NINE",
+      "forgalmazo": "FORUM",
+      "bemutato": "2026-11-05",
+      "bevetel": 68269714,
+      "nezoszam": 25386
+    },
+    {
       "magyar_cim": "HAJÓ A VÉGE",
       "eredeti_cim": "BOAT TRIP",
       "forgalmazo": "INTERCOM",
@@ -11800,6 +11880,14 @@
       "bemutato": "2024-01-11",
       "bevetel": 67222755,
       "nezoszam": 28860
+    },
+    {
+      "magyar_cim": "EBENEZER",
+      "eredeti_cim": "EBENEZER",
+      "forgalmazo": "UIP",
+      "bemutato": "2026-11-12",
+      "bevetel": 67217963,
+      "nezoszam": 23435
     },
     {
       "magyar_cim": "THE PEACEMAKER",
@@ -11962,14 +12050,6 @@
       "nezoszam": 786374
     },
     {
-      "magyar_cim": "FÉLRELÉPNI SZABAD",
-      "eredeti_cim": "FÉLRELÉPNI SZABAD",
-      "forgalmazo": "MEGAFILM",
-      "bemutato": "2026-09-24",
-      "bevetel": 65981083,
-      "nezoszam": 29103
-    },
-    {
       "magyar_cim": "CSÁBÍTÁS ELMÉLETE",
       "eredeti_cim": "",
       "forgalmazo": "INTERCOM",
@@ -12024,14 +12104,6 @@
       "bemutato": "2005-09-29",
       "bevetel": 65562090,
       "nezoszam": 69400
-    },
-    {
-      "magyar_cim": "PRÉRIFARKAS VISSZAVÁG",
-      "eredeti_cim": "COYOTE VS. ACME",
-      "forgalmazo": "PROROM",
-      "bemutato": "2026-09-24",
-      "bevetel": 65547319,
-      "nezoszam": 27509
     },
     {
       "magyar_cim": "GAGYI MAMI: MINT KÉT TOJÁS ( 3 )",
@@ -12242,6 +12314,14 @@
       "nezoszam": 41771
     },
     {
+      "magyar_cim": "ÉLETFUTÁR",
+      "eredeti_cim": "RUNNER",
+      "forgalmazo": "PROROM",
+      "bemutato": "2026-09-10",
+      "bevetel": 64283311,
+      "nezoszam": 24582
+    },
+    {
       "magyar_cim": "POLGÁRHÁBORÚ",
       "eredeti_cim": "CIVIL WAR",
       "forgalmazo": "FORUM",
@@ -12426,14 +12506,6 @@
       "nezoszam": 46814
     },
     {
-      "magyar_cim": "ÉLETFUTÁR",
-      "eredeti_cim": "RUNNER",
-      "forgalmazo": "PROROM",
-      "bemutato": "2026-09-10",
-      "bevetel": 62735411,
-      "nezoszam": 24079
-    },
-    {
       "magyar_cim": "ELLIOTT, A SÁRKÁNY",
       "eredeti_cim": "PETE'S DRAGON",
       "forgalmazo": "FÓRUM HUNGARY",
@@ -12594,14 +12666,6 @@
       "nezoszam": 46038
     },
     {
-      "magyar_cim": "DIGGER",
-      "eredeti_cim": "DIGGER",
-      "forgalmazo": "INTERCOM",
-      "bemutato": "2026-10-01",
-      "bevetel": 61648210,
-      "nezoszam": 24429
-    },
-    {
       "magyar_cim": "CSUPASZ PISZTOLY",
       "eredeti_cim": "",
       "forgalmazo": "UIP DUNA FILM",
@@ -12632,6 +12696,14 @@
       "bemutato": "2025-09-18",
       "bevetel": 61447461,
       "nezoszam": 26379
+    },
+    {
+      "magyar_cim": "EXTÁZIS UNCUT",
+      "eredeti_cim": "EXTÁZIS UNCUT",
+      "forgalmazo": "CINESUPER",
+      "bemutato": "2026-10-08",
+      "bevetel": 61267866,
+      "nezoszam": 25926
     },
     {
       "magyar_cim": "AZ ÜRESFEJŰ",
@@ -13378,6 +13450,14 @@
       "nezoszam": 47264
     },
     {
+      "magyar_cim": "KUTYA CSILLAGKÉP",
+      "eredeti_cim": "THE DOG STARS",
+      "forgalmazo": "FORUM",
+      "bemutato": "2026-08-27",
+      "bevetel": 56176838,
+      "nezoszam": 21203
+    },
+    {
       "magyar_cim": "A HARC MESTERE",
       "eredeti_cim": "",
       "forgalmazo": "BEST HOLLYWOOD",
@@ -13392,14 +13472,6 @@
       "bemutato": "2009-06-25",
       "bevetel": 56100143,
       "nezoszam": 55443
-    },
-    {
-      "magyar_cim": "KUTYA CSILLAGKÉP",
-      "eredeti_cim": "THE DOG STARS",
-      "forgalmazo": "FORUM",
-      "bemutato": "2026-08-27",
-      "bevetel": 56039233,
-      "nezoszam": 20908
     },
     {
       "magyar_cim": "ÁVE CÉZÁR",
@@ -13706,6 +13778,14 @@
       "nezoszam": 96457
     },
     {
+      "magyar_cim": "WILDWOOD - A TILTOTT VADON",
+      "eredeti_cim": "WILDWOOD",
+      "forgalmazo": "MOZINET",
+      "bemutato": "2026-10-29",
+      "bevetel": 54313216,
+      "nezoszam": 20540
+    },
+    {
       "magyar_cim": "28 ÉVVEL KÉSŐBB - A CSONTTEMPLOM",
       "eredeti_cim": "28 YEARS LATER: THE BONE TEMPLE",
       "forgalmazo": "INTERCOM",
@@ -13930,20 +14010,20 @@
       "nezoszam": 43403
     },
     {
+      "magyar_cim": "HALÁLSÍP",
+      "eredeti_cim": "WHISTLE",
+      "forgalmazo": "PROROM",
+      "bemutato": "2026-03-12",
+      "bevetel": 53203759,
+      "nezoszam": 19317
+    },
+    {
       "magyar_cim": "AMERIAKI TAXI",
       "eredeti_cim": "TAXI",
       "forgalmazo": "INTERCOM",
       "bemutato": "2004-12-02",
       "bevetel": 53119207,
       "nezoszam": 59780
-    },
-    {
-      "magyar_cim": "HALÁLSÍP",
-      "eredeti_cim": "WHISTLE",
-      "forgalmazo": "PROROM",
-      "bemutato": "2026-03-12",
-      "bevetel": 53040745,
-      "nezoszam": 19244
     },
     {
       "magyar_cim": "GOLDENEYE",
@@ -14438,8 +14518,8 @@
       "eredeti_cim": "MARSUPILAMI",
       "forgalmazo": "PROROM",
       "bemutato": "2026-06-04",
-      "bevetel": 50257255,
-      "nezoszam": 20820
+      "bevetel": 50280955,
+      "nezoszam": 20829
     },
     {
       "magyar_cim": "BALHÉ",
@@ -14746,14 +14826,6 @@
       "nezoszam": 345809
     },
     {
-      "magyar_cim": "EXTÁZIS UNCUT",
-      "eredeti_cim": "EXTÁZIS UNCUT",
-      "forgalmazo": "CINESUPER",
-      "bemutato": "2026-10-08",
-      "bevetel": 49022383,
-      "nezoszam": 21061
-    },
-    {
       "magyar_cim": "ANNIE",
       "eredeti_cim": "ANNIE",
       "forgalmazo": "INTERCOM",
@@ -14832,6 +14904,14 @@
       "bemutato": "1997-04-03",
       "bevetel": 48538767,
       "nezoszam": 147829
+    },
+    {
+      "magyar_cim": "SEGÍTSÉG!",
+      "eredeti_cim": "SEND HELP",
+      "forgalmazo": "FORUM",
+      "bemutato": "2026-01-29",
+      "bevetel": 48514679,
+      "nezoszam": 17720
     },
     {
       "magyar_cim": "BUGONIA",
@@ -14946,14 +15026,6 @@
       "nezoszam": 96640
     },
     {
-      "magyar_cim": "SEGÍTSÉG!",
-      "eredeti_cim": "SEND HELP",
-      "forgalmazo": "FORUM",
-      "bemutato": "2026-01-29",
-      "bevetel": 47912416,
-      "nezoszam": 17674
-    },
-    {
       "magyar_cim": "ŐSZ NEW YORKBAN",
       "eredeti_cim": "",
       "forgalmazo": "INTERCOM",
@@ -14968,6 +15040,14 @@
       "bemutato": "2008-11-27",
       "bevetel": 47852260,
       "nezoszam": 42548
+    },
+    {
+      "magyar_cim": "TÉRISZONY",
+      "eredeti_cim": "FALL 2: DEADPOINT",
+      "forgalmazo": "FORUM",
+      "bemutato": "2026-09-03",
+      "bevetel": 47845790,
+      "nezoszam": 17909
     },
     {
       "magyar_cim": "HOTEL MUMBAI",
@@ -15000,14 +15080,6 @@
       "bemutato": "2014-08-21",
       "bevetel": 47762455,
       "nezoszam": 33394
-    },
-    {
-      "magyar_cim": "TÉRISZONY",
-      "eredeti_cim": "FALL 2: DEADPOINT",
-      "forgalmazo": "FORUM",
-      "bemutato": "2026-09-03",
-      "bevetel": 47718892,
-      "nezoszam": 17842
     },
     {
       "magyar_cim": "ROSSZ TÁRSASÁG",
@@ -15450,6 +15522,14 @@
       "nezoszam": 42909
     },
     {
+      "magyar_cim": "A SIVATAG FIA",
+      "eredeti_cim": "THE DESERT CHILD",
+      "forgalmazo": "PROROM",
+      "bemutato": "2026-07-23",
+      "bevetel": 45413390,
+      "nezoszam": 18971
+    },
+    {
       "magyar_cim": "FEHÉR ÉJSZAKÁK",
       "eredeti_cim": "MIDSOMMAR",
       "forgalmazo": "ADS",
@@ -15490,14 +15570,6 @@
       "nezoszam": 33963
     },
     {
-      "magyar_cim": "A SIVATAG FIA",
-      "eredeti_cim": "THE DESERT CHILD",
-      "forgalmazo": "PROROM",
-      "bemutato": "2026-07-23",
-      "bevetel": 45282290,
-      "nezoszam": 18888
-    },
-    {
       "magyar_cim": "UNDERWORLD",
       "eredeti_cim": "UNDERWORLD",
       "forgalmazo": "SPI",
@@ -15536,6 +15608,14 @@
       "bemutato": "2000-05-25",
       "bevetel": 45132710,
       "nezoszam": 73886
+    },
+    {
+      "magyar_cim": "ÉRTELEM ÉS ÉRZELEM",
+      "eredeti_cim": "SENSE AND SENSIBILITY",
+      "forgalmazo": "UIP",
+      "bemutato": "2026-11-05",
+      "bevetel": 45088826,
+      "nezoszam": 17488
     },
     {
       "magyar_cim": "AMERIKAI BÉRGYILKOS",
@@ -16410,14 +16490,6 @@
       "nezoszam": 34583
     },
     {
-      "magyar_cim": "AGYAGPOFA",
-      "eredeti_cim": "CLAYFACE",
-      "forgalmazo": "INTERCOM",
-      "bemutato": "2026-10-22",
-      "bevetel": 41765725,
-      "nezoszam": 14995
-    },
-    {
       "magyar_cim": "A SÁRKÁNY CSÓKJA",
       "eredeti_cim": "",
       "forgalmazo": "BEST HOLLYWOOD",
@@ -17106,6 +17178,14 @@
       "nezoszam": 42198
     },
     {
+      "magyar_cim": "STREET FIGHTER",
+      "eredeti_cim": "STREET FIGHTER",
+      "forgalmazo": "UIP",
+      "bemutato": "2026-10-15",
+      "bevetel": 39039040,
+      "nezoszam": 13842
+    },
+    {
       "magyar_cim": "APÁK GYÖNGYE",
       "eredeti_cim": "GOODRICH",
       "forgalmazo": "PROROM",
@@ -17136,6 +17216,14 @@
       "bemutato": "2025-04-17",
       "bevetel": 38937580,
       "nezoszam": 15113
+    },
+    {
+      "magyar_cim": "MACSKÁK A MÚZEUMBAN 2. - EGYIPTOM KINCSEI",
+      "eredeti_cim": "CATS IN THE MUSEUM 2 - TREASURES OF EGYPT",
+      "forgalmazo": "VERTIGO",
+      "bemutato": "2026-10-01",
+      "bevetel": 38906100,
+      "nezoszam": 16743
     },
     {
       "magyar_cim": "CSONTDARÁLÓ",
@@ -17458,6 +17546,14 @@
       "nezoszam": 31677
     },
     {
+      "magyar_cim": "FÖLDSZINT",
+      "eredeti_cim": "FÖLDSZINT",
+      "forgalmazo": "CIRKO FILM",
+      "bemutato": "2026-10-01",
+      "bevetel": 37623534,
+      "nezoszam": 15005
+    },
+    {
       "magyar_cim": "KANDAHÁR",
       "eredeti_cim": "KANDAHAR",
       "forgalmazo": "FORUM",
@@ -17736,6 +17832,14 @@
       "bemutato": "2017-09-07",
       "bevetel": 36775592,
       "nezoszam": 26642
+    },
+    {
+      "magyar_cim": "MOMMY BLUE",
+      "eredeti_cim": "MOMMY BLUE",
+      "forgalmazo": "INTERCOM",
+      "bemutato": "2026-10-08",
+      "bevetel": 36769436,
+      "nezoszam": 17560
     },
     {
       "magyar_cim": "BARBIE: CSILLAGOK KÖZÖTT",
@@ -18274,14 +18378,6 @@
       "nezoszam": 28055
     },
     {
-      "magyar_cim": "STREET FIGHTER",
-      "eredeti_cim": "STREET FIGHTER",
-      "forgalmazo": "UIP",
-      "bemutato": "2026-10-15",
-      "bevetel": 35020815,
-      "nezoszam": 12422
-    },
-    {
       "magyar_cim": "ZATHURA - AZ ŰRFOGÓCSKA",
       "eredeti_cim": "ZATHURA",
       "forgalmazo": "INTERCOM",
@@ -18754,20 +18850,20 @@
       "nezoszam": 805383
     },
     {
-      "magyar_cim": "FÖLDSZINT",
-      "eredeti_cim": "FÖLDSZINT",
-      "forgalmazo": "CIRKO FILM",
-      "bemutato": "2026-10-01",
-      "bevetel": 33139894,
-      "nezoszam": 13174
-    },
-    {
       "magyar_cim": "NÉGY ESKÜVŐ EGY TEMETÉS",
       "eredeti_cim": "",
       "forgalmazo": "MOKÉP",
       "bemutato": "Nincs adat",
       "bevetel": 33063950,
       "nezoszam": 198292
+    },
+    {
+      "magyar_cim": "BÁLNAHULLÁS",
+      "eredeti_cim": "WHALEFALL",
+      "forgalmazo": "FORUM",
+      "bemutato": "2026-10-15",
+      "bevetel": 32944956,
+      "nezoszam": 11716
     },
     {
       "magyar_cim": "Z A HANGYA",
@@ -18888,6 +18984,14 @@
       "bemutato": "2011-09-29",
       "bevetel": 32576286,
       "nezoszam": 26713
+    },
+    {
+      "magyar_cim": "TAD ÉS A CSODALÁMPA",
+      "eredeti_cim": "TAD AND THE MAGIC LAMP",
+      "forgalmazo": "UIP",
+      "bemutato": "2026-08-27",
+      "bevetel": 32543180,
+      "nezoszam": 14852
     },
     {
       "magyar_cim": "VISSZA A JÖVŐBE 2.",
@@ -19034,14 +19138,6 @@
       "nezoszam": 20607
     },
     {
-      "magyar_cim": "TAD ÉS A CSODALÁMPA",
-      "eredeti_cim": "TAD AND THE MAGIC LAMP",
-      "forgalmazo": "UIP",
-      "bemutato": "2026-08-27",
-      "bevetel": 32074325,
-      "nezoszam": 14643
-    },
-    {
       "magyar_cim": "CSENDES ÉJ",
       "eredeti_cim": "SILENT NIGHT",
       "forgalmazo": "VERTIGO",
@@ -19056,6 +19152,14 @@
       "bemutato": "2002-04-25",
       "bevetel": 32050103,
       "nezoszam": 38493
+    },
+    {
+      "magyar_cim": "A JÉGRÉMES",
+      "eredeti_cim": "ICE CREAM MAN",
+      "forgalmazo": "FORUM",
+      "bemutato": "2026-08-13",
+      "bevetel": 32048191,
+      "nezoszam": 12140
     },
     {
       "magyar_cim": "JACKIE CHAN ELSŐ CSAPÁS",
@@ -19096,14 +19200,6 @@
       "bemutato": "2017-12-28",
       "bevetel": 31892672,
       "nezoszam": 22101
-    },
-    {
-      "magyar_cim": "A JÉGRÉMES",
-      "eredeti_cim": "ICE CREAM MAN",
-      "forgalmazo": "FORUM",
-      "bemutato": "2026-08-13",
-      "bevetel": 31874367,
-      "nezoszam": 12042
     },
     {
       "magyar_cim": "SZERELEM MÁSODIK LÁTÁSRA",
@@ -19154,20 +19250,20 @@
       "nezoszam": 21803
     },
     {
+      "magyar_cim": "A SÁRKÁNYŐRZŐ",
+      "eredeti_cim": "DRAGONKEEPER",
+      "forgalmazo": "FORUM",
+      "bemutato": "2024-11-07",
+      "bevetel": 31701561,
+      "nezoszam": 16054
+    },
+    {
       "magyar_cim": "LINCOLN",
       "eredeti_cim": "LINCOLN",
       "forgalmazo": "INTERCOM",
       "bemutato": "2013-01-31",
       "bevetel": 31696070,
       "nezoszam": 24706
-    },
-    {
-      "magyar_cim": "A SÁRKÁNYŐRZŐ",
-      "eredeti_cim": "DRAGONKEEPER",
-      "forgalmazo": "FORUM",
-      "bemutato": "2024-11-07",
-      "bevetel": 31662361,
-      "nezoszam": 16026
     },
     {
       "magyar_cim": "A SZOBA",
@@ -19410,6 +19506,14 @@
       "nezoszam": 11702
     },
     {
+      "magyar_cim": "PIPIÁNA HOPPSZ ÉS A MORMOTA TITKA",
+      "eredeti_cim": "CHICKENHARE AND THE SECRET OF THE GROUNDHOG",
+      "forgalmazo": "FORUM",
+      "bemutato": "2026-03-19",
+      "bevetel": 31044200,
+      "nezoszam": 13724
+    },
+    {
       "magyar_cim": "SILENT HILL - KINYILATKOZTATÁS",
       "eredeti_cim": "SILENT HILL: REVELATION 3D",
       "forgalmazo": "FÓRUM HUNGARY",
@@ -19448,14 +19552,6 @@
       "bemutato": "1998-07-09",
       "bevetel": 30993161,
       "nezoszam": 75370
-    },
-    {
-      "magyar_cim": "PIPIÁNA HOPPSZ ÉS A MORMOTA TITKA",
-      "eredeti_cim": "CHICKENHARE AND THE SECRET OF THE GROUNDHOG",
-      "forgalmazo": "FORUM",
-      "bemutato": "2026-03-19",
-      "bevetel": 30982200,
-      "nezoszam": 13684
     },
     {
       "magyar_cim": "A SZOMSZÉD SZOBA",
@@ -19770,14 +19866,6 @@
       "nezoszam": 13039
     },
     {
-      "magyar_cim": "MACSKÁK A MÚZEUMBAN 2. - EGYIPTOM KINCSEI",
-      "eredeti_cim": "CATS IN THE MUSEUM 2 - TREASURES OF EGYPT",
-      "forgalmazo": "VERTIGO",
-      "bemutato": "2026-10-01",
-      "bevetel": 29839150,
-      "nezoszam": 13085
-    },
-    {
       "magyar_cim": "GHOST",
       "eredeti_cim": "",
       "forgalmazo": "UIP DUNA FILM",
@@ -19816,14 +19904,6 @@
       "bemutato": "2003-04-24",
       "bevetel": 29681357,
       "nezoszam": 37467
-    },
-    {
-      "magyar_cim": "BÁLNAHULLÁS",
-      "eredeti_cim": "WHALEFALL",
-      "forgalmazo": "FORUM",
-      "bemutato": "2026-10-15",
-      "bevetel": 29664940,
-      "nezoszam": 10557
     },
     {
       "magyar_cim": "SZITAKÖTŐ",
@@ -20064,6 +20144,14 @@
       "bemutato": "2007-04-05",
       "bevetel": 29183697,
       "nezoszam": 83419
+    },
+    {
+      "magyar_cim": "SHAUN, A BÁRÁNY ÉS MOSZATVÉG SZÖRNYE",
+      "eredeti_cim": "SHAUN THE SHEEP: THE BEAST OF MOSSY BOTTOM",
+      "forgalmazo": "MOZINET",
+      "bemutato": "2026-09-24",
+      "bevetel": 29124178,
+      "nezoszam": 12637
     },
     {
       "magyar_cim": "BUNYÓ",
@@ -20906,6 +20994,14 @@
       "nezoszam": 18269
     },
     {
+      "magyar_cim": "HOGYAN RABOLJ BANKOT",
+      "eredeti_cim": "HOW TO ROB A BANK",
+      "forgalmazo": "INTERCOM",
+      "bemutato": "2026-11-19",
+      "bevetel": 26995780,
+      "nezoszam": 9595
+    },
+    {
       "magyar_cim": "VÉN CSONTOK",
       "eredeti_cim": "OLD DOGS",
       "forgalmazo": "FÓRUM HUNGARY",
@@ -21354,14 +21450,6 @@
       "nezoszam": 18280
     },
     {
-      "magyar_cim": "MOMMY BLUE",
-      "eredeti_cim": "MOMMY BLUE",
-      "forgalmazo": "INTERCOM",
-      "bemutato": "2026-10-08",
-      "bevetel": 26039850,
-      "nezoszam": 12917
-    },
-    {
       "magyar_cim": "BÖLCSŐD LESZ KOPORSÓD",
       "eredeti_cim": "CRADLE TO THE HANDLE",
       "forgalmazo": "INTERCOM",
@@ -21530,6 +21618,14 @@
       "nezoszam": 43681
     },
     {
+      "magyar_cim": "DERMESZTŐ KÓR",
+      "eredeti_cim": "COLD STORAGE",
+      "forgalmazo": "PROROM",
+      "bemutato": "2026-02-19",
+      "bevetel": 25494728,
+      "nezoszam": 9590
+    },
+    {
       "magyar_cim": "GHOST LAND – A RETTEGÉS HÁTA",
       "eredeti_cim": "GHOST LAND",
       "forgalmazo": "ADS",
@@ -21544,14 +21640,6 @@
       "bemutato": "2003-05-15",
       "bevetel": 25378523,
       "nezoszam": 39209
-    },
-    {
-      "magyar_cim": "DERMESZTŐ KÓR",
-      "eredeti_cim": "COLD STORAGE",
-      "forgalmazo": "PROROM",
-      "bemutato": "2026-02-19",
-      "bevetel": 25373512,
-      "nezoszam": 9526
     },
     {
       "magyar_cim": "ÉJSZAKA A HÁZBAN",
@@ -21690,14 +21778,6 @@
       "nezoszam": 32127
     },
     {
-      "magyar_cim": "SHAUN, A BÁRÁNY ÉS MOSZATVÉG SZÖRNYE",
-      "eredeti_cim": "SHAUN THE SHEEP: THE BEAST OF MOSSY BOTTOM",
-      "forgalmazo": "MOZINET",
-      "bemutato": "2026-09-24",
-      "bevetel": 24953049,
-      "nezoszam": 10816
-    },
-    {
       "magyar_cim": "FÉLHOMÁLY",
       "eredeti_cim": "HALF LIGHT",
       "forgalmazo": "BEST HOLLYWOOD",
@@ -21768,6 +21848,14 @@
       "bemutato": "2010-02-25",
       "bevetel": 24817285,
       "nezoszam": 21120
+    },
+    {
+      "magyar_cim": "HEIDI ÉS A KIS HIÚZ",
+      "eredeti_cim": "HEIDI - DIE LEGENDE VOM LUCHS",
+      "forgalmazo": "ADS",
+      "bemutato": "2026-10-22",
+      "bevetel": 24792035,
+      "nezoszam": 10288
     },
     {
       "magyar_cim": "CSALÁDI FŐNYEREMÉNY",
@@ -22306,6 +22394,22 @@
       "nezoszam": 17267
     },
     {
+      "magyar_cim": "AZ ERDŐ ZENÉJE",
+      "eredeti_cim": "LE CHANT DES FORÊTS",
+      "forgalmazo": "MOZINET",
+      "bemutato": "2026-11-12",
+      "bevetel": 23316698,
+      "nezoszam": 9565
+    },
+    {
+      "magyar_cim": "MŰANYAG ÉGBOLT",
+      "eredeti_cim": "WHITE PLASTIC SKY",
+      "forgalmazo": "FORUM",
+      "bemutato": "2023-03-30",
+      "bevetel": 23254706,
+      "nezoszam": 12632
+    },
+    {
       "magyar_cim": "IMMIGRANTS - JÓSKA MENNI AMERIKA",
       "eredeti_cim": "IMMIGRANT L.A. DOLCE VITA",
       "forgalmazo": "HUNGARICOM",
@@ -22360,14 +22464,6 @@
       "bemutato": "2004-04-08",
       "bevetel": 23171878,
       "nezoszam": 32668
-    },
-    {
-      "magyar_cim": "MŰANYAG ÉGBOLT",
-      "eredeti_cim": "WHITE PLASTIC SKY",
-      "forgalmazo": "FORUM",
-      "bemutato": "2023-03-30",
-      "bevetel": 23163706,
-      "nezoszam": 12432
     },
     {
       "magyar_cim": "MACSKANŐ",
@@ -22922,6 +23018,14 @@
       "nezoszam": 29772
     },
     {
+      "magyar_cim": "MOTOR CITY",
+      "eredeti_cim": "MOTOR CITY",
+      "forgalmazo": "INTERCOM",
+      "bemutato": "2026-07-23",
+      "bevetel": 21803955,
+      "nezoszam": 8360
+    },
+    {
       "magyar_cim": "TÜNDÉRI BAJKEVERŐ",
       "eredeti_cim": "MY FAIRY TROUBLEMAKER",
       "forgalmazo": "VERTIGO",
@@ -23000,14 +23104,6 @@
       "bemutato": "2018-10-25",
       "bevetel": 21681498,
       "nezoszam": 19421
-    },
-    {
-      "magyar_cim": "MOTOR CITY",
-      "eredeti_cim": "MOTOR CITY",
-      "forgalmazo": "INTERCOM",
-      "bemutato": "2026-07-23",
-      "bevetel": 21669730,
-      "nezoszam": 8065
     },
     {
       "magyar_cim": "MACBETH",
@@ -23626,6 +23722,14 @@
       "nezoszam": 148138
     },
     {
+      "magyar_cim": "MEG FOGNAK ÖLNI",
+      "eredeti_cim": "THEY WILL KILL YOU",
+      "forgalmazo": "INTERCOM",
+      "bemutato": "2026-03-26",
+      "bevetel": 20517631,
+      "nezoszam": 7775
+    },
+    {
       "magyar_cim": "VOLT EGYSZER EGY NYÁR",
       "eredeti_cim": "AFTERSUN",
       "forgalmazo": "ADS",
@@ -23656,14 +23760,6 @@
       "bemutato": "2018-06-14",
       "bevetel": 20485383,
       "nezoszam": 16042
-    },
-    {
-      "magyar_cim": "MEG FOGNAK ÖLNI",
-      "eredeti_cim": "THEY WILL KILL YOU",
-      "forgalmazo": "INTERCOM",
-      "bemutato": "2026-03-26",
-      "bevetel": 20479751,
-      "nezoszam": 7755
     },
     {
       "magyar_cim": "EURÓPA EXPRES.",
@@ -24514,6 +24610,14 @@
       "nezoszam": 18653
     },
     {
+      "magyar_cim": "SZÉLHÁMOSÉK",
+      "eredeti_cim": "LES PARFAIT(S)",
+      "forgalmazo": "VERTIGO",
+      "bemutato": "2026-10-29",
+      "bevetel": 18883126,
+      "nezoszam": 7070
+    },
+    {
       "magyar_cim": "HÉT ÉLET",
       "eredeti_cim": "SEVEN POUNDS",
       "forgalmazo": "INTERCOM",
@@ -24632,6 +24736,14 @@
       "bemutato": "2019-03-21",
       "bevetel": 18640185,
       "nezoszam": 12138
+    },
+    {
+      "magyar_cim": "DUZZOGI HAL KALANDJAI",
+      "eredeti_cim": "THE POUT-POUT FISH",
+      "forgalmazo": "ADS",
+      "bemutato": "2026-09-10",
+      "bevetel": 18612320,
+      "nezoszam": 8132
     },
     {
       "magyar_cim": "BELFAST",
@@ -25832,14 +25944,6 @@
       "bemutato": "2015-02-12",
       "bevetel": 16558410,
       "nezoszam": 12212
-    },
-    {
-      "magyar_cim": "DUZZOGI HAL KALANDJAI",
-      "eredeti_cim": "THE POUT-POUT FISH",
-      "forgalmazo": "ADS",
-      "bemutato": "2026-09-10",
-      "bevetel": 16557175,
-      "nezoszam": 7258
     },
     {
       "magyar_cim": "LATTE, ÉS A TITOKZATOS VARÁZSKŐ",
@@ -27258,6 +27362,14 @@
       "nezoszam": 12603
     },
     {
+      "magyar_cim": "A FENEVAD",
+      "eredeti_cim": "THE BEAST",
+      "forgalmazo": "VERTIGO",
+      "bemutato": "2026-11-12",
+      "bevetel": 14541495,
+      "nezoszam": 5005
+    },
+    {
       "magyar_cim": "VILMA ÉS A FÉRFIAK",
       "eredeti_cim": "TRE MENN TIL VILMA",
       "forgalmazo": "CIRKO FILM",
@@ -27456,14 +27568,6 @@
       "bemutato": "2002-12-12",
       "bevetel": 14324461,
       "nezoszam": 15559
-    },
-    {
-      "magyar_cim": "HEIDI ÉS A KIS HIÚZ",
-      "eredeti_cim": "HEIDI - DIE LEGENDE VOM LUCHS",
-      "forgalmazo": "ADS",
-      "bemutato": "2026-10-22",
-      "bevetel": 14321745,
-      "nezoszam": 5928
     },
     {
       "magyar_cim": "ÖLVE VAGY HALVA",
@@ -28226,6 +28330,14 @@
       "nezoszam": 17707
     },
     {
+      "magyar_cim": "ROLLING LOUD - A FESZT KIVAN",
+      "eredeti_cim": "ROLLING LOUD",
+      "forgalmazo": "FORUM",
+      "bemutato": "2026-10-08",
+      "bevetel": 13342317,
+      "nezoszam": 6137
+    },
+    {
       "magyar_cim": "RICSI A GÓLYA",
       "eredeti_cim": "RICHARD THE STORK",
       "forgalmazo": "BIG BANG MEDIA",
@@ -28568,14 +28680,6 @@
       "bemutato": "2024-03-21",
       "bevetel": 12896177,
       "nezoszam": 6021
-    },
-    {
-      "magyar_cim": "ROLLING LOUD - A FESZT KIVAN",
-      "eredeti_cim": "ROLLING LOUD",
-      "forgalmazo": "FORUM",
-      "bemutato": "2026-10-08",
-      "bevetel": 12888947,
-      "nezoszam": 5974
     },
     {
       "magyar_cim": "BARÁTNŐK ÚJRATÖLTVE",
@@ -29954,6 +30058,14 @@
       "nezoszam": 9609
     },
     {
+      "magyar_cim": "GEORGE MICHAEL: THE FAITH TOUR",
+      "eredeti_cim": "GEORGE MICHAEL - THE FAITH TOUR",
+      "forgalmazo": "UIP",
+      "bemutato": "2026-11-05",
+      "bevetel": 11151246,
+      "nezoszam": 3405
+    },
+    {
       "magyar_cim": "BELEVALÓ PAPAPÓTLÓ",
       "eredeti_cim": "",
       "forgalmazo": "UIP DUNA FILM",
@@ -29992,6 +30104,14 @@
       "bemutato": "1992-02-28",
       "bevetel": 11051529,
       "nezoszam": 150292
+    },
+    {
+      "magyar_cim": "PRIMETIME",
+      "eredeti_cim": "PRIMETIME",
+      "forgalmazo": "ADS",
+      "bemutato": "2026-11-19",
+      "bevetel": 11046078,
+      "nezoszam": 3917
     },
     {
       "magyar_cim": "MEDVE",
@@ -30130,6 +30250,14 @@
       "nezoszam": 13412
     },
     {
+      "magyar_cim": "THE SOCIAL RECKONING – A HÁLÓZAT ÁRA",
+      "eredeti_cim": "THE SOCIAL RECKONING",
+      "forgalmazo": "INTERCOM",
+      "bemutato": "2026-10-15",
+      "bevetel": 10925446,
+      "nezoszam": 4067
+    },
+    {
       "magyar_cim": "BÚJJ,BÚJJ ÖRDÖG",
       "eredeti_cim": "",
       "forgalmazo": "INTERCOM",
@@ -30216,6 +30344,14 @@
       "bemutato": "1992-09-18",
       "bevetel": 10812405,
       "nezoszam": 129643
+    },
+    {
+      "magyar_cim": "MOULIN",
+      "eredeti_cim": "MOULIN",
+      "forgalmazo": "ADS",
+      "bemutato": "2026-11-12",
+      "bevetel": 10809273,
+      "nezoszam": 4364
     },
     {
       "magyar_cim": "RENDŐRAKADÉMIA 4.",
@@ -31394,6 +31530,14 @@
       "nezoszam": 7335
     },
     {
+      "magyar_cim": "PÁRHUZAMOS TÖRTÉNETEK",
+      "eredeti_cim": "HISTOIRES PARALLÈLES",
+      "forgalmazo": "CIRKO FILM",
+      "bemutato": "2026-10-22",
+      "bevetel": 9445403,
+      "nezoszam": 3668
+    },
+    {
       "magyar_cim": "A GYEREKEK JÓL VANNAK",
       "eredeti_cim": "THE KIDS ARE ALL RIGHT",
       "forgalmazo": "BUDAPEST FILM",
@@ -31440,14 +31584,6 @@
       "bemutato": "2019-04-11",
       "bevetel": 9424077,
       "nezoszam": 6989
-    },
-    {
-      "magyar_cim": "THE SOCIAL RECKONING – A HÁLÓZAT ÁRA",
-      "eredeti_cim": "THE SOCIAL RECKONING",
-      "forgalmazo": "INTERCOM",
-      "bemutato": "2026-10-15",
-      "bevetel": 9407771,
-      "nezoszam": 3530
     },
     {
       "magyar_cim": "AZ ÚT",
@@ -32562,6 +32698,14 @@
       "nezoszam": 53230
     },
     {
+      "magyar_cim": "TONY - EGY SÉF SZÜLETÉSE",
+      "eredeti_cim": "TONY",
+      "forgalmazo": "ADS",
+      "bemutato": "2026-10-01",
+      "bevetel": 8401814,
+      "nezoszam": 3195
+    },
+    {
       "magyar_cim": "REJTEKHELY",
       "eredeti_cim": "",
       "forgalmazo": "INTERCOM",
@@ -33114,6 +33258,14 @@
       "nezoszam": 3209
     },
     {
+      "magyar_cim": "MONSTER MIA - A SZÖRNYSULI",
+      "eredeti_cim": "MONSTER MIA",
+      "forgalmazo": "ADS",
+      "bemutato": "2026-10-29",
+      "bevetel": 7903260,
+      "nezoszam": 3418
+    },
+    {
       "magyar_cim": "TŐRJÖN KI A FRÁSZ",
       "eredeti_cim": "",
       "forgalmazo": "FLAMEX",
@@ -33576,14 +33728,6 @@
       "bemutato": "2021-06-24",
       "bevetel": 7484350,
       "nezoszam": 4526
-    },
-    {
-      "magyar_cim": "TONY - EGY SÉF SZÜLETÉSE",
-      "eredeti_cim": "TONY",
-      "forgalmazo": "ADS",
-      "bemutato": "2026-10-01",
-      "bevetel": 7477994,
-      "nezoszam": 2896
     },
     {
       "magyar_cim": "TÉTOVA FÉLRELÉPŐK",
@@ -36146,6 +36290,14 @@
       "nezoszam": 14046
     },
     {
+      "magyar_cim": "RÁMÁJANA – LEGENDA SZÜLETIK",
+      "eredeti_cim": "RAMAYANA: A LEGEND IS BORN",
+      "forgalmazo": "INTERCOM",
+      "bemutato": "2026-11-19",
+      "bevetel": 5646030,
+      "nezoszam": 2013
+    },
+    {
       "magyar_cim": "HALÁLOS HAJSZA",
       "eredeti_cim": "",
       "forgalmazo": "HUNGARICOM",
@@ -36746,6 +36898,14 @@
       "nezoszam": 5725
     },
     {
+      "magyar_cim": "BARRY ÉS ÉN",
+      "eredeti_cim": "MEIN FREUND BARRY",
+      "forgalmazo": "VERTIGO",
+      "bemutato": "2026-11-19",
+      "bevetel": 5266900,
+      "nezoszam": 2000
+    },
+    {
       "magyar_cim": "ROKETEER",
       "eredeti_cim": "",
       "forgalmazo": "INTERCOM",
@@ -37082,6 +37242,14 @@
       "nezoszam": 4045
     },
     {
+      "magyar_cim": "NYOLCLÁBÚ KÖVETŐK",
+      "eredeti_cim": "SPIDER ISLAND",
+      "forgalmazo": "FORUM",
+      "bemutato": "2026-08-27",
+      "bevetel": 5079784,
+      "nezoszam": 2003
+    },
+    {
       "magyar_cim": "MULLHOLLAND FALLS",
       "eredeti_cim": "",
       "forgalmazo": "FLAMEX",
@@ -37242,14 +37410,6 @@
       "nezoszam": 67671
     },
     {
-      "magyar_cim": "NYOLCLÁBÚ KÖVETŐK",
-      "eredeti_cim": "SPIDER ISLAND",
-      "forgalmazo": "FORUM",
-      "bemutato": "2026-08-27",
-      "bevetel": 4987736,
-      "nezoszam": 1953
-    },
-    {
       "magyar_cim": "SZOBAFOGSÁG",
       "eredeti_cim": "",
       "forgalmazo": "SKY FILM",
@@ -37280,6 +37440,14 @@
       "bemutato": "2004-06-03",
       "bevetel": 4968416,
       "nezoszam": 9333
+    },
+    {
+      "magyar_cim": "MINDENT LÁTHATTOK",
+      "eredeti_cim": "YOU CAN SEE EVERYTHING",
+      "forgalmazo": "MOZINET",
+      "bemutato": "2026-11-05",
+      "bevetel": 4967900,
+      "nezoszam": 1519
     },
     {
       "magyar_cim": "CSÓK",
@@ -37752,6 +37920,14 @@
       "bemutato": "2001-05-03",
       "bevetel": 4722721,
       "nezoszam": 7779
+    },
+    {
+      "magyar_cim": "DE GAULLE – AZ ELLENÁLLÁS HAJNALA",
+      "eredeti_cim": "DE GAULLE – TILTING IRON",
+      "forgalmazo": "ADS",
+      "bemutato": "2026-10-22",
+      "bevetel": 4722602,
+      "nezoszam": 2048
     },
     {
       "magyar_cim": "AZ ÖRÖKBEADÁS",
@@ -38378,6 +38554,14 @@
       "nezoszam": 9858
     },
     {
+      "magyar_cim": "VADÁSZIDÉNY 2.",
+      "eredeti_cim": "OPEN SEASON 2",
+      "forgalmazo": "PROROM",
+      "bemutato": "2026-05-28",
+      "bevetel": 4312470,
+      "nezoszam": 1737
+    },
+    {
       "magyar_cim": "PAD A PARKBAN",
       "eredeti_cim": "",
       "forgalmazo": "BUDAPEST FILM",
@@ -38432,14 +38616,6 @@
       "bemutato": "2006-03-23",
       "bevetel": 4302678,
       "nezoszam": 7046
-    },
-    {
-      "magyar_cim": "PÁRHUZAMOS TÖRTÉNETEK",
-      "eredeti_cim": "HISTOIRES PARALLÈLES",
-      "forgalmazo": "CIRKO FILM",
-      "bemutato": "2026-10-22",
-      "bevetel": 4301747,
-      "nezoszam": 1661
     },
     {
       "magyar_cim": "LŐPOR TURMIX",
@@ -38664,14 +38840,6 @@
       "bemutato": "2015-02-05",
       "bevetel": 4217946,
       "nezoszam": 4142
-    },
-    {
-      "magyar_cim": "VADÁSZIDÉNY 2.",
-      "eredeti_cim": "OPEN SEASON 2",
-      "forgalmazo": "PROROM",
-      "bemutato": "2026-05-28",
-      "bevetel": 4214920,
-      "nezoszam": 1664
     },
     {
       "magyar_cim": "FALLAL SZEMBEN",
@@ -39072,6 +39240,14 @@
       "bemutato": "2002-02-07",
       "bevetel": 4010992,
       "nezoszam": 7052
+    },
+    {
+      "magyar_cim": "MENYEMRE ÜTÖK",
+      "eredeti_cim": "FOCKER IN-LAW (12)",
+      "forgalmazo": "UIP",
+      "bemutato": "2026-11-26",
+      "bevetel": 3995405,
+      "nezoszam": 1397
     },
     {
       "magyar_cim": "NAPOK ROMJAI",
@@ -40394,6 +40570,14 @@
       "nezoszam": 7054
     },
     {
+      "magyar_cim": "SZUPERHŐSÖK KÉZIKÖNYVE",
+      "eredeti_cim": "HANDBOOK FOR SUPERHEROES: RED MASK",
+      "forgalmazo": "PROROM",
+      "bemutato": "2026-11-19",
+      "bevetel": 3492180,
+      "nezoszam": 1555
+    },
+    {
       "magyar_cim": "NINCSEN NEKEM VÁGYAM",
       "eredeti_cim": "",
       "forgalmazo": "BUDAPEST FILM",
@@ -41496,6 +41680,14 @@
       "bemutato": "2010-11-11",
       "bevetel": 3067275,
       "nezoszam": 3011
+    },
+    {
+      "magyar_cim": "ROSE",
+      "eredeti_cim": "ROSE",
+      "forgalmazo": "CIRKO FILM",
+      "bemutato": "2026-11-05",
+      "bevetel": 3065708,
+      "nezoszam": 1315
     },
     {
       "magyar_cim": "NÉGY ÉVSZAK: ÚJ KEZDET",
@@ -43602,6 +43794,14 @@
       "nezoszam": 22173
     },
     {
+      "magyar_cim": "EGY BIZTONSÁGOS HELY",
+      "eredeti_cim": "LA MAISON DES FEMMES",
+      "forgalmazo": "MOZINET",
+      "bemutato": "2026-10-15",
+      "bevetel": 2353891,
+      "nezoszam": 961
+    },
+    {
       "magyar_cim": "ÖRÜLET TORKÁBAN",
       "eredeti_cim": "",
       "forgalmazo": "FLAMEX",
@@ -43888,14 +44088,6 @@
       "bemutato": "2002-08-01",
       "bevetel": 2249533,
       "nezoszam": 4836
-    },
-    {
-      "magyar_cim": "EGY BIZTONSÁGOS HELY",
-      "eredeti_cim": "LA MAISON DES FEMMES",
-      "forgalmazo": "MOZINET",
-      "bemutato": "2026-10-15",
-      "bevetel": 2249441,
-      "nezoszam": 919
     },
     {
       "magyar_cim": "MEDICINE MAN",
@@ -44704,14 +44896,6 @@
       "bemutato": "2007-07-11",
       "bevetel": 1992060,
       "nezoszam": 3154
-    },
-    {
-      "magyar_cim": "DE GAULLE – AZ ELLENÁLLÁS HAJNALA",
-      "eredeti_cim": "DE GAULLE – TILTING IRON",
-      "forgalmazo": "ADS",
-      "bemutato": "2026-10-22",
-      "bevetel": 1988066,
-      "nezoszam": 813
     },
     {
       "magyar_cim": "SZTRIPTIZGYILKOS",
@@ -47218,6 +47402,14 @@
       "nezoszam": 864
     },
     {
+      "magyar_cim": "MÉG EGYET AZ ÚTRA",
+      "eredeti_cim": "LE CITTÀ DI PIANURA",
+      "forgalmazo": "MOZINET",
+      "bemutato": "2026-11-19",
+      "bevetel": 1353374,
+      "nezoszam": 525
+    },
+    {
       "magyar_cim": "ANNA FILMJE",
       "eredeti_cim": "",
       "forgalmazo": "HUNNIAFILSTÚDIÓ",
@@ -47480,6 +47672,14 @@
       "bemutato": "1997-10-23",
       "bevetel": 1295390,
       "nezoszam": 4758
+    },
+    {
+      "magyar_cim": "A NYÁR KALANDORAI",
+      "eredeti_cim": "SUNNY DANCER",
+      "forgalmazo": "CINETEL MEDIA DISTRIBUTION",
+      "bemutato": "2026-10-29",
+      "bevetel": 1291525,
+      "nezoszam": 530
     },
     {
       "magyar_cim": "BARAN",
@@ -49016,6 +49216,14 @@
       "bemutato": "2009-01-22",
       "bevetel": 1007730,
       "nezoszam": 1362
+    },
+    {
+      "magyar_cim": "EGY SZOBALÁNY NAPLÓJA",
+      "eredeti_cim": "DAIRY OF A CHAMBERMAID",
+      "forgalmazo": "CIRKO FILM",
+      "bemutato": "2026-11-19",
+      "bevetel": 1007560,
+      "nezoszam": 404
     },
     {
       "magyar_cim": "A MEGTALÁLT IDŐ",
@@ -51368,6 +51576,14 @@
       "bemutato": "2024-05-16",
       "bevetel": 557495,
       "nezoszam": 246
+    },
+    {
+      "magyar_cim": "A LEGMAGÁNYOSABB EMBER A VÁROSBAN",
+      "eredeti_cim": "THE LONELIEST MAN IN TOWN",
+      "forgalmazo": "VERTIGO",
+      "bemutato": "2026-11-19",
+      "bevetel": 555880,
+      "nezoszam": 222
     },
     {
       "magyar_cim": "GYERTEK EL A MENNYORSZÁG",
